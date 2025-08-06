@@ -1,0 +1,113 @@
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-image: url('image/cups-fisio.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+}
+
+.header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0 0 0;
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+  margin: 0;
+  display: block;
+}
+
+.header-info h1 {
+  margin: 0;
+  font-size: 2em;
+  color: #fff;
+  text-shadow: 1px 1px 8px #222;
+}
+
+.slogan {
+  color: #fff;
+  font-size: 1.1em;
+  margin-top: 6px;
+  text-shadow: 1px 1px 8px #222;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  background: rgba(0,0,0,0.3);
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+nav a:hover {
+  background: #fff;
+  color: #222;
+}
+
+.servicos-container,
+.carousel-area {
+  background: transparent;
+  box-shadow: none;
+}
+
+.carousel-slide {
+  color: #fff;
+  text-shadow: 1px 1px 8px #222;
+}
+
+@media (max-width: 700px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  nav {
+    justify-content: flex-start;
+    width: 100%;
+  }
+  .logo {
+    width: 70px;
+  }
+  .header-info h1 {
+    font-size: 1.3em;
+  }
+}
+.header-info, .slogan, .carousel-slide h3 {
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+  padding: 4px 12px;
+}
+
+nav a.active,
+nav a:focus {
+  background: #fff;
+  color: #222;
+  outline: none;
+}
+button:focus, a:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.carousel-track {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+
+
+
